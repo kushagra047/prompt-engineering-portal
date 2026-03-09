@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prompt Playground</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/darkmode.js"></script>
+<script defer src="js/search.js"></script>
+<script defer src="js/animations.js"></script>
+<script defer src="js/playground.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+<h1>Prompt Engineering Portal</h1>
+<input type="text" id="searchBar" placeholder="Search topics...">
+</header>
+
+<div class="layout">
+    <aside class="sidebar">
+        <h3>Topics</h3>
+        <a href="index.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="examples.html">Examples</a>
+        <a href="playground.html">Prompt Playground</a>
+        <a href="best-practices.html">Best Practices</a>
+    </aside>
+
+    <main>
+        <h2>AI Prompt Playground</h2>
+
+        <p>
+        The Prompt Playground allows you to experiment with different prompts and see how an AI model might respond.
+        Try writing a question, instruction, or task and click the generate button to simulate an AI response.
+        </p>
+
+        <div class="card fade">
+            <h3>Try Your Prompt</h3>
+            <textarea id="promptInput" rows="6" placeholder="Enter your prompt here..." style="width: 100%; border-radius: 6px; padding: 10px; background: #1a1a1a; color: white; border: none; outline: none;"></textarea>
+            <br><br>
+            <button onclick="generate()" style="padding: 10px 15px; border: none; border-radius: 6px; background: #333; color: white; cursor: pointer;">Generate Response</button>
+        </div>
+
+        <div class="card fade">
+            <h3>Output</h3>
+            <div id="output">
+            Your AI response will appear here.
+            </div>
+        </div>
+
+        <div class="card fade">
+            <h3>Example Prompts</h3>
+            <ul>
+                <li>Explain machine learning in simple terms</li>
+                <li>Write a short story about robots</li>
+                <li>List 5 programming languages</li>
+                <li>Explain recursion like I am 10 years old</li>
+                <li>Give tips to learn Python programming</li>
+            </ul>
+        </div>
+
+        <div class="card fade">
+            <h3>Tips for Writing Better Prompts</h3>
+            <ul>
+                <li>Be clear and specific</li>
+                <li>Provide context if necessary</li>
+                <li>Ask for structured outputs like lists or steps</li>
+                <li>Use role prompting (e.g., "You are a teacher")</li>
+                <li>Limit the response length if needed</li>
+            </ul>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

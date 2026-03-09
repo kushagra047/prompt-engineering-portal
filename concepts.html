@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Concepts - Prompt Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/darkmode.js"></script>
+<script defer src="js/search.js"></script>
+<script defer src="js/animations.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+<h1>Prompt Engineering Portal</h1>
+<input type="text" id="searchBar" placeholder="Search topics...">
+</header>
+
+<div class="layout">
+    <aside class="sidebar">
+        <h3>Topics</h3>
+        <a href="index.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="examples.html">Examples</a>
+        <a href="playground.html">Prompt Playground</a>
+        <a href="best-practices.html">Best Practices</a>
+    </aside>
+
+    <main>
+        <h2>Core Prompt Engineering Concepts</h2>
+
+        <p>
+        Prompt Engineering involves several important concepts that help users design better prompts
+        for AI systems. Understanding these concepts allows developers and users to guide AI models
+        to generate more accurate and useful responses.
+        </p>
+
+        <div class="card fade">
+            <h3>Zero Shot Prompting</h3>
+            <p>
+            Zero-shot prompting is when an AI model is asked to perform a task without providing any
+            examples in the prompt. The model relies only on its training knowledge to generate the answer.
+            </p>
+            <p><b>Example:</b></p>
+            <pre>Translate the following sentence into French:
+"Hello, how are you?"</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Few Shot Prompting</h3>
+            <p>
+            Few-shot prompting includes a few examples in the prompt before asking the AI to perform the task.
+            These examples help the model understand the pattern and generate better results.
+            </p>
+            <p><b>Example:</b></p>
+            <pre>English: Hello
+French: Bonjour
+
+English: Thank you
+French: Merci</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Chain of Thought Prompting</h3>
+            <p>
+            Chain-of-thought prompting encourages the AI model to explain its reasoning step-by-step
+            before giving the final answer. This technique improves performance for complex reasoning tasks.
+            </p>
+            <p><b>Example Prompt:</b></p>
+            <pre>Solve this problem step by step:
+If a train travels 60 km in 1 hour, how far will it travel in 3 hours?</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Role Prompting</h3>
+            <p>
+            Role prompting assigns a specific role or identity to the AI model to guide its response style.
+            This helps the AI behave like a professional or expert in a particular field.
+            </p>
+            <p><b>Example Prompt:</b></p>
+            <pre>You are a professional software engineer.
+Explain the concept of Object-Oriented Programming in simple terms.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Instruction Prompting</h3>
+            <p>
+            Instruction prompting gives clear instructions to the AI model about what task it needs to perform.
+            Clear instructions help reduce ambiguity and improve the quality of responses.
+            </p>
+            <p><b>Example:</b></p>
+            <pre>Write a 5-line summary of Artificial Intelligence.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Contextual Prompting</h3>
+            <p>
+            Contextual prompting provides background information or context to the AI before asking a question.
+            This helps the AI generate responses that are more relevant to the situation.
+            </p>
+            <p><b>Example:</b></p>
+            <pre>Context: You are helping a beginner learn Python.
+
+Question: Explain what a list is in Python.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Output Formatting</h3>
+            <p>
+            Output formatting specifies how the AI should structure its response, such as in lists,
+            tables, JSON, or bullet points.
+            </p>
+            <p><b>Example:</b></p>
+            <pre>List 5 programming languages in bullet points.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>Prompt Chaining</h3>
+            <p>
+            Prompt chaining is a technique where multiple prompts are connected together.
+            The output of one prompt becomes the input for another prompt, allowing complex tasks
+            to be broken down into smaller steps.
+            </p>
+        </div>
+
+        <div class="card fade">
+            <h3>Temperature and Tokens</h3>
+            <p>
+            Temperature controls the randomness of the AI output. A lower temperature produces more
+            deterministic results, while a higher temperature generates more creative responses.
+            Tokens represent pieces of text processed by the AI model.
+            </p>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

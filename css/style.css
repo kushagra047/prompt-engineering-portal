@@ -1,0 +1,157 @@
+/* Global */
+body{
+font-family: 'Segoe UI', Arial, sans-serif;
+margin:0;
+background:#000;
+color:white;
+line-height:1.6;
+}
+
+/* Header */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 30px;
+background:#0f0f0f;
+box-shadow:0 3px 10px rgba(0,0,0,0.6);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+header h1{
+font-size:24px;
+letter-spacing:1px;
+}
+
+header input{
+padding:10px;
+border-radius:8px;
+border:none;
+outline:none;
+width:220px;
+background:#1a1a1a;
+color:white;
+}
+
+/* Layout */
+.layout{
+display:flex;
+min-height:100vh;
+}
+
+/* Sidebar */
+.sidebar{
+width:230px;
+background:#0a0a0a;
+padding:25px;
+border-right:1px solid #222;
+}
+
+.sidebar h3{
+margin-bottom:15px;
+color:#ddd;
+}
+
+.sidebar a{
+display:block;
+color:#ccc;
+text-decoration:none;
+margin:10px 0;
+padding:10px;
+border-radius:6px;
+transition:all 0.3s ease;
+}
+
+.sidebar a:hover{
+background:#1f1f1f;
+transform:translateX(6px);
+color:white;
+}
+
+/* Main Content */
+main{
+padding:40px;
+flex:1;
+}
+
+/* Cards */
+.card{
+background:#111;
+padding:25px;
+border-radius:12px;
+margin-bottom:25px;
+box-shadow:0 0 15px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(255,255,255,0.08);
+}
+
+/* List */
+.card ul{
+padding-left:20px;
+}
+
+.card li{
+margin:8px 0;
+}
+
+/* Fade Animation */
+.fade{
+animation:fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(15px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Scrollbar (modern look) */
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:#0f0f0f;
+}
+
+::-webkit-scrollbar-thumb{
+background:#333;
+border-radius:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.layout{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+height:auto;
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.sidebar a{
+margin:0;
+}
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Examples</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/darkmode.js"></script>
+<script defer src="js/search.js"></script>
+<script defer src="js/animations.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+function showExample1(){
+    document.getElementById("output1").innerHTML = "Recursion means solving a problem by breaking it into smaller versions of the same problem until it becomes very simple to solve.";
+}
+function showExample2(){
+    document.getElementById("output2").innerHTML = "Artificial Intelligence is the ability of computers to perform tasks that normally require human intelligence, such as learning, reasoning, and problem solving.";
+}
+function showExample3(){
+    document.getElementById("output3").innerHTML = "Python is a popular programming language used for web development, data science, automation, and artificial intelligence.";
+}
+</script>
+</head>
+<body>
+
+<header>
+<h1>Prompt Engineering Portal</h1>
+<input type="text" id="searchBar" placeholder="Search topics...">
+</header>
+
+<div class="layout">
+    <aside class="sidebar">
+        <h3>Topics</h3>
+        <a href="index.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="examples.html">Examples</a>
+        <a href="playground.html">Prompt Playground</a>
+        <a href="best-practices.html">Best Practices</a>
+    </aside>
+
+    <main>
+        <h2>Prompt Engineering Examples</h2>
+
+        <p>
+        This section shows some simple examples of prompts and the responses that an AI model might generate.
+        Click the button below each prompt to see the example response.
+        </p>
+
+        <div class="card fade">
+            <h3>Example 1</h3>
+            <pre>Explain recursion like I am 10 years old</pre>
+            <button onclick="showExample1()">Show Response</button>
+            <p id="output1"></p>
+        </div>
+
+        <div class="card fade">
+            <h3>Example 2</h3>
+            <pre>Explain Artificial Intelligence in simple terms</pre>
+            <button onclick="showExample2()">Show Response</button>
+            <p id="output2"></p>
+        </div>
+
+        <div class="card fade">
+            <h3>Example 3</h3>
+            <pre>What is Python programming language?</pre>
+            <button onclick="showExample3()">Show Response</button>
+            <p id="output3"></p>
+        </div>
+
+        <div class="card fade">
+            <h3>Why Examples Are Important</h3>
+            <p>
+            Examples help users understand how prompts work and how AI models respond to different types of questions.
+            By experimenting with prompts, users can learn how to improve their prompt design skills and get better
+            results from AI systems.
+            </p>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

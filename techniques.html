@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Techniques - Prompt Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/darkmode.js"></script>
+<script defer src="js/search.js"></script>
+<script defer src="js/animations.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+<h1>Prompt Engineering Portal</h1>
+<input type="text" id="searchBar" placeholder="Search topics...">
+</header>
+
+<div class="layout">
+    <aside class="sidebar">
+        <h3>Topics</h3>
+        <a href="index.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="concepts.html">Concepts</a>
+        <a href="techniques.html">Techniques</a>
+        <a href="examples.html">Examples</a>
+        <a href="playground.html">Prompt Playground</a>
+        <a href="best-practices.html">Best Practices</a>
+    </aside>
+
+    <main>
+        <h2>Prompt Engineering Techniques</h2>
+
+        <p>
+        Prompt engineering techniques help users design better prompts to guide AI models
+        towards generating accurate and useful responses. Different techniques are used
+        depending on the type of task such as reasoning, coding, content generation,
+        and problem solving.
+        </p>
+
+        <div class="card fade">
+            <h3>1. Role Prompting</h3>
+            <p>Role prompting assigns a specific role to the AI model so it behaves like an expert in that field.</p>
+            <b>Example:</b>
+            <pre>You are a professional data scientist.
+Explain what machine learning is in simple terms.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>2. Instruction Prompting</h3>
+            <p>Instruction prompting gives clear instructions about what the AI should do.</p>
+            <b>Example:</b>
+            <pre>Write a 5-line summary about Artificial Intelligence.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>3. Context Prompting</h3>
+            <p>Context prompting provides background information before asking a question so the AI can generate more relevant responses.</p>
+            <b>Example:</b>
+            <pre>Context: The user is a beginner learning Python.
+
+Explain what a Python dictionary is.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>4. Step-by-Step Reasoning</h3>
+            <p>This technique encourages the AI to explain the reasoning process step-by-step before giving the final answer.</p>
+            <b>Example:</b>
+            <pre>Solve the following problem step by step:
+If a train travels 60 km in 1 hour,
+how far will it travel in 3 hours?</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>5. Few-Shot Prompting</h3>
+            <p>Few-shot prompting provides a few examples before asking the AI to perform the task.</p>
+            <b>Example:</b>
+            <pre>English: Hello
+French: Bonjour
+
+English: Thank you
+French: Merci
+
+English: Good morning
+French:</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>6. Output Formatting</h3>
+            <p>Output formatting tells the AI how the answer should be structured, such as lists, tables, or JSON format.</p>
+            <b>Example:</b>
+            <pre>List 5 programming languages in bullet points.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>7. Prompt Chaining</h3>
+            <p>Prompt chaining breaks a complex task into smaller prompts. The output of one prompt becomes the input for the next prompt.</p>
+        </div>
+
+        <div class="card fade">
+            <h3>8. Constraint Prompting</h3>
+            <p>Constraint prompting limits the response using rules such as word limits, specific formats, or style guidelines.</p>
+            <b>Example:</b>
+            <pre>Explain blockchain technology in exactly 3 sentences.</pre>
+        </div>
+
+        <div class="card fade">
+            <h3>9. Creative Prompting</h3>
+            <p>Creative prompting encourages AI to generate imaginative or artistic content such as stories, poems, or creative ideas.</p>
+            <b>Example:</b>
+            <pre>Write a short science fiction story about a robot exploring Mars.</pre>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
